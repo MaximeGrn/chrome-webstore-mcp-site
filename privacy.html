@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Comment Chrome Web Store MCP et le connecteur Google Analytics accèdent aux données, les utilisent et les conservent.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Confidentialité — Chrome Web Store MCP</title>
+  <link rel="canonical" href="https://maximegrn.github.io/chrome-webstore-mcp-site/privacy.html">
+  <link rel="icon" type="image/png" href="assets/favicon.png"><link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div class="wrap">
+    <header class="site-header"><a class="brand" href="./"><img src="assets/logo.png" width="48" height="48" alt=""><span>Chrome Web Store MCP</span></a><nav class="nav" aria-label="Navigation principale"><a href="./">Présentation</a><a href="privacy.html" aria-current="page">Confidentialité</a><a href="terms.html">Conditions</a></nav></header>
+    <main id="contenu" class="legal">
+      <p class="eyebrow">Vos données</p><h1>Politique de confidentialité</h1><p class="date">Dernière mise à jour : 5 décembre 2026</p>
+      <p>Cette politique décrit l’installation personnelle de <strong>Chrome Web Store MCP</strong> et du connecteur <strong>Google Analytics MCP</strong> associé au même projet Google Cloud. L’éditeur est Maxime Guérin, joignable à <a href="mailto:maxiguerin348@gmail.com">maxiguerin348@gmail.com</a>. Les connecteurs s’exécutent sur une machine contrôlée par l’utilisateur et communiquent avec son client MCP, par exemple OpenBot.</p>
+      <h2>1. Données consultées et finalités</h2>
+      <p>Les données servent à répondre aux demandes de l’utilisateur, analyser les performances de ses extensions, comprendre l’acquisition et examiner les fiches et les retours utilisateurs.</p>
+      <table><thead><tr><th scope="col">Source</th><th scope="col">Données accessibles</th></tr></thead><tbody>
+        <tr><td>API Chrome Web Store</td><td>Statistiques éditeur disponibles, notes et avis (y compris les noms d’affichage et textes publics de leurs auteurs), et état de publication des extensions auxquelles le compte autorisé a accès.</td></tr>
+        <tr><td>API Google Analytics</td><td>Comptes et propriétés autorisés, métadonnées et rapports disponibles, incluant selon la propriété le trafic, les événements, les sources et les campagnes.</td></tr>
+        <tr><td>Fiches publiques</td><td>Titre, description, catégorie, langues, informations de version et de confidentialité, liens, icône et captures disponibles sur la fiche publique.</td></tr>
+      </tbody></table>
+      <p>Une propriété Analytics de fiche Chrome Web Store mesure l’activité sur cette fiche. Elle ne donne pas automatiquement accès à l’activité interne de l’extension.</p>
+      <h2>2. Autorisations Google</h2>
+      <p>L’accès aux données privées utilise OAuth et votre consentement explicite. Chaque connecteur demande son propre accès en lecture seule : <code class="scope">chromewebstore.readonly</code> ou <code class="scope">analytics.readonly</code>. Les mots de passe Google ne sont ni demandés ni enregistrés par les connecteurs. Ils ne disposent pas de droits pour publier une extension, modifier une fiche, répondre à un avis ou modifier une propriété Analytics.</p>
+      <h2>3. Stockage et durée de conservation</h2>
+      <p>Les identifiants OAuth et jetons de renouvellement sont conservés dans des fichiers privés sur la machine qui exécute les connecteurs. Ils restent présents jusqu’à leur remplacement ou leur suppression par l’utilisateur. Ils ne sont jamais intégrés à ce site ou à son dépôt public.</p>
+      <p>Le MCP Web Store ne constitue pas de base historique de statistiques. Les réponses et images sont traitées en mémoire ; les images de fiches ne sont pas mises en cache sur disque par ce connecteur. La configuration des extensions suivies est mémorisée localement. Le client MCP et les outils utilisés par l’assistant peuvent conserver conversations, rapports, mémoire, fichiers exportés et journaux selon leur propre configuration. Des sauvegardes locales peuvent également contenir ces fichiers, y compris les identifiants.</p>
+      <h2>4. Destinataires et services tiers</h2>
+      <ul>
+        <li><strong>Google</strong> reçoit les demandes d’authentification et les requêtes à ses API ou pages publiques.</li>
+        <li><strong>Votre client MCP et votre fournisseur d’IA</strong> peuvent recevoir les résultats des outils, y compris statistiques, avis et images, lorsque vous les faites analyser. Le traitement et la conservation chez ces fournisseurs dépendent de leurs conditions et de vos réglages. L’exécution locale du connecteur ne signifie pas que les données restent exclusivement sur votre machine.</li>
+        <li><strong>Markdown.new</strong> reçoit l’URL publique de l’extension pour en extraire la fiche. Cette requête ne contient ni jeton OAuth, ni statistique privée, ni identifiant de connexion. Une lecture directe de Google peut compléter cette extraction.</li>
+        <li><strong>GitHub Pages</strong> héberge ce site et peut traiter les données techniques habituelles d’une visite, notamment l’adresse IP, selon la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">politique de confidentialité de GitHub</a>. Ce site n’ajoute aucun outil de mesure d’audience, cookie applicatif ou formulaire.</li>
+      </ul>
+      <h2>5. Utilisation limitée des données Google</h2>
+      <p>Les données Google sont utilisées uniquement pour fournir les fonctions d’analyse demandées par l’utilisateur. L’éditeur ne les vend pas, ne les utilise pas pour le ciblage publicitaire et ne les utilise pas pour entraîner un modèle d’IA généraliste. L’utilisation des informations reçues des API Google et leur transfert vers d’autres applications respectent la <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, y compris ses exigences « Limited Use ». L’utilisateur doit choisir un client et un fournisseur d’IA dont les réglages sont compatibles avec ces engagements.</p>
+      <h2>6. Révocation et suppression</h2>
+      <p>Vous pouvez révoquer l’accès à tout moment depuis les <a href="https://myaccount.google.com/connections">connexions de votre compte Google</a>, en sélectionnant l’application correspondante. Cela empêche les accès futurs, sans supprimer automatiquement les fichiers et résultats déjà conservés.</p>
+      <p>Pour supprimer les données locales, retirez les identifiants et la configuration des connecteurs, puis effacez les rapports, conversations, mémoires, exports et sauvegardes concernés dans votre environnement. Les suppressions chez un fournisseur tiers se gèrent auprès de ce fournisseur. Pour toute question ou demande concernant l’installation de l’éditeur, écrivez à l’adresse de contact ci-dessus.</p>
+      <h2>7. Évolution de cette politique</h2>
+      <p>Cette page sera actualisée si les fonctions ou les pratiques décrites changent. La date de mise à jour figure en haut de la page.</p>
+    </main>
+    <footer class="site-footer"><div class="footer-top"><span>© 2026 Maxime Guérin</span><a href="mailto:maxiguerin348@gmail.com">Contacter l’éditeur</a></div><p>Projet indépendant, sans affiliation ni approbation de Google.</p></footer>
+  </div>
+</body>
+</html>
