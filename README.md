@@ -13,6 +13,8 @@ Published with GitHub Pages from `main`, root directory, without Jekyll or third
 
 The site does not provide Google authentication. OAuth callbacks remain local to the installed connectors. The hosting domain is not an OAuth redirect URI.
 
+The homepage includes the Google Search Console verification meta tag supplied by the site owner. Keep it in place: Google periodically rechecks ownership. Adding the tag does not itself complete the account-side verification in Search Console or OAuth branding review.
+
 Support: https://github.com/MaximeGrn/chrome-webstore-mcp-site/issues. The support email required in Google Cloud is configured there, not published on this website.
 
 ## Branding asset
