@@ -1,6 +1,6 @@
-# Chrome Web Store MCP — public information site
+# MaximeGrn Extension Insights — public information site
 
-Static presentation, privacy policy and terms for the personal Chrome Web Store MCP and Google Analytics MCP installation maintained by Maxime Guérin.
+Static presentation, privacy policy and terms for **MaximeGrn Extension Insights**, the personal Chrome Web Store MCP and Google Analytics MCP installation maintained by Maxime Guerin. The OAuth application name must match this brand exactly. The local connector names and implementation repository are unchanged.
 
 This repository contains only public website files and original branding assets. It does not contain the MCP implementation, Google client configuration, credentials, private analytics or a login endpoint.
 
@@ -12,6 +12,8 @@ Published with GitHub Pages from `main`, root directory, without Jekyll or third
 - OAuth upload asset: `assets/logo-google-120.png` (120 × 120 PNG, under 1 MB).
 
 The site does not provide Google authentication. OAuth callbacks remain local to the installed connectors. The hosting domain is not an OAuth redirect URI.
+
+Support: https://github.com/MaximeGrn/chrome-webstore-mcp-site/issues. The support email required in Google Cloud is configured there, not published on this website.
 
 ## Branding asset
 
